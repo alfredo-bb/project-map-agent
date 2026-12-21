@@ -1,0 +1,29 @@
+{
+  "repo": "langchain-ai/open_deep_research",
+  "commit": "1b7d2e80db9faa586165c60e09096dbbfd483a64",
+  "split": "desarrollo",
+  "agents": [
+    "src/legacy/graph.py:474",
+    "src/legacy/graph.py:487",
+    "src/legacy/multi_agent.py:462",
+    "src/legacy/multi_agent.py:474",
+    "src/open_deep_research/deep_researcher.py:353",
+    "src/open_deep_research/deep_researcher.py:589",
+    "src/open_deep_research/deep_researcher.py:701"
+  ],
+  "tools": [
+    "ConductResearch",
+    "ResearchComplete",
+    "think_tool",
+    "tavily_search",
+    "duckduckgo_search",
+    "web_search",
+    "Sections",
+    "Introduction",
+    "Conclusion",
+    "FinishReport",
+    "Question",
+    "Section",
+    "FinishResearch"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "repo": "langchain-ai/memory-agent",
+  "commit": "d0cf8b75df1948274d04777bbb7a5f707aeabecf",
+  "split": "desarrollo",
+  "agents": [
+    "src/memory_agent/graph.py:102"
+  ],
+  "tools": [
+    "upsert_memory"
+  ]
+}

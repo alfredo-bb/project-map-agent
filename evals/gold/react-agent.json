@@ -1,0 +1,11 @@
+{
+  "repo": "langchain-ai/react-agent",
+  "commit": "f4795e42c9911d562362f1dc53f2bda40dcc3dc8",
+  "split": "desarrollo",
+  "agents": [
+    "src/react_agent/graph.py:69"
+  ],
+  "tools": [
+    "search"
+  ]
+}

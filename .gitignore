@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.env
+evals/repos/
+
+# Generated reports: they quote the analysed project, so they are never committed
+project-map-out/
+informe*/
+report*/
+report*.html
+report*.pdf
+facts.json
+run.json

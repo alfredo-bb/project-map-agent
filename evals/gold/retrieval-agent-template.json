@@ -1,0 +1,10 @@
+{
+  "repo": "langchain-ai/retrieval-agent-template",
+  "commit": "bf0b20c0bcb74044303e90522a7162f67a3a0a0b",
+  "split": "desarrollo",
+  "agents": [
+    "src/retrieval_graph/graph.py:139",
+    "src/retrieval_graph/index_graph.py:59"
+  ],
+  "tools": []
+}

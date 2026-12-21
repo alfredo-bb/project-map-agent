@@ -1,0 +1,21 @@
+{
+  "repo": "langchain-ai/executive-ai-assistant",
+  "commit": "758db7174223da7864feea7c9f8d1aba12923037",
+  "split": "examen",
+  "agents": [
+    "eaia/main/graph.py:162",
+    "eaia/reflection_graphs.py:97",
+    "eaia/reflection_graphs.py:186",
+    "eaia/cron_graph.py:50",
+    "eaia/main/find_meeting_time.py:70"
+  ],
+  "tools": [
+    "get_events_for_days",
+    "NewEmailDraft",
+    "ResponseEmailDraft",
+    "Question",
+    "MeetingAssistant",
+    "SendCalendarInvite",
+    "Ignore"
+  ]
+}

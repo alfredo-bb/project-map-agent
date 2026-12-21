@@ -1,0 +1,13 @@
+{
+  "repo": "langchain-ai/data-enrichment",
+  "commit": "3adf240043190e3d57305414fa780b3193d7f569",
+  "split": "desarrollo",
+  "agents": [
+    "src/enrichment_agent/graph.py:217"
+  ],
+  "tools": [
+    "scrape_website",
+    "search",
+    "Info"
+  ]
+}

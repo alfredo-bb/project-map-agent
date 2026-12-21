@@ -1,0 +1,9 @@
+{
+  "repo": "langchain-ai/company-researcher",
+  "commit": "d62bcbfd7e2bd477432d01c0a80dfb3791eb67d9",
+  "split": "examen",
+  "agents": [
+    "src/agent/graph.py:219"
+  ],
+  "tools": []
+}

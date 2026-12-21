@@ -1,0 +1,17 @@
+{
+  "repo": "anthropics/claude-quickstarts",
+  "commit": "9089c6a3c9cee90dcc882aacad5a7b79589d890d",
+  "split": "examen",
+  "agents": [
+    "agent.py:113"
+  ],
+  "tools": [
+    "think",
+    "file_read",
+    "file_write",
+    "calculator",
+    "code_execution",
+    "web_search"
+  ],
+  "subdir": "agents"
+}

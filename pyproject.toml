@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-map-agent"
+version = "0.7.0"
+description = "Explains how an AI project works by reading its code, without running it."
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+project-map-agent = "project_map_agent.cli:main"
+
+# External packages can add support for another framework by registering here.
+[project.entry-points."project_map_agent.extractors"]
+langgraph = "project_map_agent.extractors.langgraph:LangGraphExtractor"
+openai_agents = "project_map_agent.extractors.openai_agents:OpenAIAgentsExtractor"
+claude_code = "project_map_agent.extractors.claude_code:ClaudeCodeExtractor"
+sdk = "project_map_agent.extractors.sdk:SdkExtractor"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
