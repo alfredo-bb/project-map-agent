@@ -1,12 +1,27 @@
-# project-map-agent
+<div align="center">
+
+# 🗺️ project-map-agent
+
+**Understand any AI codebase in minutes.**<br>
+Static analysis that maps agents, tools, prompts and entry points, with file and line for every fact.
+
+![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+![LangGraph](https://img.shields.io/badge/LangGraph-supported-1C3C3C?logo=langchain&logoColor=white)
+![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-supported-412991?logo=openai&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-supported-D97757?logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-supported-555555)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **English** · [Español](README.es.md)
+
+![Report for the example project: a request to POST /chat can reach two agents and one LLM call, each linked to its tools](docs/report.png)
+
+</div>
 
 Point it at an AI project you have never seen and it explains how it works: where a request comes in, which agents there are, which tools and prompts each one uses, what data it touches and which files look unused. Every fact comes with its file and line.
 
 It reads the code without running it. Unless you turn on the LLM option, nothing leaves your machine.
-
-![Report for the example project: a request to POST /chat can reach two agents and one LLM call, each linked to its tools](docs/report.png)
 
 ## Usage
 
@@ -57,9 +72,15 @@ Code analysis is Python only. If the repo uses another known framework (CrewAI, 
 
 ## How it is built
 
-```
-code ──> index (ast) ──> extractors ──> facts (JSON) ──> HTML report
-                                             └──> optional LLM ──> verifier ──┘
+```mermaid
+flowchart LR
+    C[Source code] --> I[Index<br/>Python ast]
+    I --> X[Extractors<br/>LangGraph · OpenAI · Anthropic<br/>Agents SDK · Claude Code]
+    X --> F[(facts.json)]
+    F --> H[[HTML / PDF report<br/>EN · ES]]
+    F -. optional .-> L[LLM summary]
+    L --> V{Verifier<br/>every claim must cite a fact}
+    V --> H
 ```
 
 - **Facts come from `ast`, not from an LLM.** They are repeatable, free and testable.
@@ -103,7 +124,13 @@ pip install -e ".[dev]"
 pytest
 ```
 
-Code comments are in Spanish.
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+</p>
+
+Pure Python standard library (`ast`, `json`, `html`), no runtime dependencies · optional OpenAI-compatible or Anthropic LLM · pytest
 
 ## License
 
